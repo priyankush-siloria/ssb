@@ -8,6 +8,8 @@ from blueprints.token_check import get_check_tokne
 
 from quart_cors import cors
 
+import utils.transport
+import utils.session
 app = Quart(__name__)
 
 app = cors(app, allow_origin="*", allow_headers="*", allow_methods=["GET", "POST", "PUT", "DELETE"])
