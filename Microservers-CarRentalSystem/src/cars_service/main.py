@@ -8,6 +8,8 @@ from blueprints.health_check_blueprint import health_check_blueprint
 from blueprints.post_add_car import post_cars_blueprint
 from blueprints.delete_car import delete_car_order_blueprint
 
+import utils.transport
+import utils.session
 app = Quart(__name__)
 app.register_blueprint(get_cars_blueprint)
 app.register_blueprint(get_car_blueprint)
